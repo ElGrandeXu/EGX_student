@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EGX_student - Guide du workspace</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#hero" aria-label="Retour au debut">
+        <span class="brand-mark">EGX</span>
+        <span class="brand-text">student guide</span>
+      </a>
+      <nav class="nav" aria-label="Navigation">
+        <a href="#start">Demarrer</a>
+        <a href="#map">Carte</a>
+        <a href="#problems">Problemes</a>
+        <a href="#modules">Modules</a>
+        <a href="#prompts">Prompts</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">La bible simple du workspace</p>
+          <h1>Un endroit pour penser, ranger, produire et apprendre avec l'IA.</h1>
+          <p class="lead">
+            EGX_student n'est pas un dossier de prompts. C'est une methode de
+            travail pour garder le controle quand tu changes d'outil, de cours,
+            de projet ou de modele IA.
+          </p>
+          <div class="hero-actions" aria-label="Actions principales">
+            <a class="button primary" href="../ONBOARDING.md">Lancer l'onboarding</a>
+            <a class="button secondary" href="#map">Comprendre la carte</a>
+          </div>
+        </div>
+
+        <aside class="start-card" aria-label="Resume rapide">
+          <p class="card-label">Regle en une phrase</p>
+          <strong>Le LLM est temporaire. Le workspace est durable.</strong>
+          <ul>
+            <li>Le flou va dans <a href="../00_inbox/README.md">00_inbox/</a></li>
+            <li>Les projets vont dans <a href="../02_projects/README.md">02_projects/</a></li>
+            <li>Les rendus vont dans <a href="../10_exports/README.md">10_exports/</a></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section" id="start">
+        <div class="section-heading">
+          <p class="eyebrow">Commencer sans stress</p>
+          <h2>Si tu ne sais pas quoi faire, suis juste ces 5 etapes.</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <span>1</span>
+            <h3>Lis le point d'entree</h3>
+            <p>Il explique le but du workspace et le premier prompt a lancer.</p>
+            <a href="../README.md">README.md</a>
+          </article>
+          <article class="step">
+            <span>2</span>
+            <h3>Lance l'onboarding</h3>
+            <p>5 questions pour comprendre tes cours, projets, assets et limites.</p>
+            <a href="../ONBOARDING.md">ONBOARDING.md</a>
+          </article>
+          <article class="step">
+            <span>3</span>
+            <h3>Mets le flou au bon endroit</h3>
+            <p>Si tu hesites plus de 10 secondes, ne bloque pas.</p>
+            <a href="../00_inbox/README.md">00_inbox/</a>
+          </article>
+          <article class="step">
+            <span>4</span>
+            <h3>Choisis un seul projet actif</h3>
+            <p>Un projet clair vaut mieux que dix idees ouvertes.</p>
+            <a href="../02_projects/README.md">02_projects/</a>
+          </article>
+          <article class="step">
+            <span>5</span>
+            <h3>Garde les rendus propres</h3>
+            <p>Ce qui est pret a envoyer, rendre ou partager finit ici.</p>
+            <a href="../10_exports/README.md">10_exports/</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dark" id="map">
+        <div class="section-heading compact">
+          <p class="eyebrow">Architecture du workspace</p>
+          <h2>Chaque dossier a un role simple.</h2>
+          <p>Clique sur un dossier pour voir son README.</p>
+        </div>
+
+        <div class="folder-grid">
+          <a class="folder" href="../00_inbox/README.md">
+            <span>00</span>
+            <strong>inbox</strong>
+            <p>Je ne sais pas encore ou ranger.</p>
+          </a>
+          <a class="folder" href="../01_profile/README.md">
+            <span>01</span>
+            <strong>profile</strong>
+            <p>Qui je suis, mon niveau, mes objectifs.</p>
+          </a>
+          <a class="folder" href="../02_projects/README.md">
+            <span>02</span>
+            <strong>projects</strong>
+            <p>Ce que je produis vraiment.</p>
+          </a>
+          <a class="folder" href="../03_briefs/README.md">
+            <span>03</span>
+            <strong>briefs</strong>
+            <p>Consignes et demandes a clarifier.</p>
+          </a>
+          <a class="folder" href="../04_research/README.md">
+            <span>04</span>
+            <strong>research</strong>
+            <p>Sources, benchmarks, notes de cours.</p>
+          </a>
+          <a class="folder" href="../05_design/README.md">
+            <span>05</span>
+            <strong>design</strong>
+            <p>Audits, parcours, decisions UI/UX.</p>
+          </a>
+          <a class="folder" href="../06_ai_workflows/README.md">
+            <span>06</span>
+            <strong>ai_workflows</strong>
+            <p>Methodes IA, tools, agents, skills.</p>
+          </a>
+          <a class="folder" href="../07_business/README.md">
+            <span>07</span>
+            <strong>business</strong>
+            <p>Offres, prix, prospection, valeur.</p>
+          </a>
+          <a class="folder" href="../08_portfolio/README.md">
+            <span>08</span>
+            <strong>portfolio</strong>
+            <p>Case studies, preuves, entretiens.</p>
+          </a>
+          <a class="folder" href="../09_memory/README.md">
+            <span>09</span>
+            <strong>memory</strong>
+            <p>Decisions et lecons a garder.</p>
+          </a>
+          <a class="folder" href="../10_exports/README.md">
+            <span>10</span>
+            <strong>exports</strong>
+            <p>Ce qui est pret a rendre ou partager.</p>
+          </a>
+          <a class="folder" href="../_templates/README.md">
+            <span>_</span>
+            <strong>templates</strong>
+            <p>Modeles reutilisables a remplir.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="problems">
+        <div class="section-heading">
+          <p class="eyebrow">Pourquoi ce workspace existe</p>
+          <h2>Les vrais problemes et les fichiers qui les traitent.</h2>
+        </div>
+
+        <div class="mapping-list">
+          <article class="map-row">
+            <div>
+              <span class="pain">Couts / tokens</span>
+              <h3>Utiliser moins de contexte, obtenir une sortie utile.</h3>
+            </div>
+            <a href="../06_ai_workflows/AI_BUDGET.md">AI_BUDGET.md</a>
+          </article>
+          <article class="map-row">
+            <div>
+              <span class="pain">Dependance IA</span>
+              <h3>Penser d'abord, demander a l'IA de critiquer ensuite.</h3>
+            </div>
+            <a href="../06_ai_workflows/AI_AS_JUNIOR.md">AI_AS_JUNIOR.md</a>
+          </article>
+          <article class="map-row">
+            <div>
+              <span class="pain">Chaos d'organisation</span>
+              <h3>Ranger les assets sans bloquer sur le dossier parfait.</h3>
+            </div>
+            <a href="../_templates/asset-triage-template.md">asset-triage</a>
+          </article>
+          <article class="map-row">
+            <div>
+              <span class="pain">Qualite UI/UX</span>
+              <h3>Passer de "c'est joli" a probleme, impact, correction.</h3>
+            </div>
+            <a href="../_templates/ux-audit-template.md">ux-audit</a>
+          </article>
+          <article class="map-row">
+            <div>
+              <span class="pain">Surcharge outils</span>
+              <h3>Commencer par un workflow avant de rever d'un agent.</h3>
+            </div>
+            <a href="../06_ai_workflows/BUILD_AI_TOOLS.md">BUILD_AI_TOOLS.md</a>
+          </article>
+          <article class="map-row">
+            <div>
+              <span class="pain">Portfolio honnete</span>
+              <h3>Montrer ton role exact, tes limites et tes decisions.</h3>
+            </div>
+            <a href="../_templates/case-study-template.md">case-study</a>
+          </article>
+          <article class="map-row">
+            <div>
+              <span class="pain">Faire de l'argent avec l'IA</span>
+              <h3>Vendre un resultat clair, pas une promesse magique.</h3>
+            </div>
+            <a href="../_templates/freelance-offer-template.md">offre freelance</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="modules">
+        <div class="section-heading">
+          <p class="eyebrow">Les modules importants</p>
+          <h2>Tu n'as pas besoin de tout ouvrir. Commence par ceux-la.</h2>
+        </div>
+
+        <div class="module-grid">
+          <article class="module">
+            <span class="module-number">01</span>
+            <h3>Onboarding</h3>
+            <p>Pour installer ton usage du workspace en 5 questions.</p>
+            <a href="../ONBOARDING.md">Ouvrir</a>
+          </article>
+          <article class="module">
+            <span class="module-number">02</span>
+            <h3>Budget IA</h3>
+            <p>Pour eviter les conversations longues et couteuses.</p>
+            <a href="../06_ai_workflows/AI_BUDGET.md">Ouvrir</a>
+          </article>
+          <article class="module">
+            <span class="module-number">03</span>
+            <h3>IA comme junior</h3>
+            <p>Pour apprendre encore, au lieu de deleguer ton cerveau.</p>
+            <a href="../06_ai_workflows/AI_AS_JUNIOR.md">Ouvrir</a>
+          </article>
+          <article class="module">
+            <span class="module-number">04</span>
+            <h3>Build tools</h3>
+            <p>Pour creer workflow, tool, agent ou skill sans usine a gaz.</p>
+            <a href="../06_ai_workflows/BUILD_AI_TOOLS.md">Ouvrir</a>
+          </article>
+          <article class="module">
+            <span class="module-number">05</span>
+            <h3>Troubleshooting</h3>
+            <p>Pour corriger vite : trop long, trop flou, trop de fichiers lus.</p>
+            <a href="../TROUBLESHOOTING.md">Ouvrir</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="prompts">
+        <div class="section-heading compact">
+          <p class="eyebrow">Prompts de depart</p>
+          <h2>Copie une phrase, avance, puis range le resultat.</h2>
+          <p>
+            Le but n'est pas de parler longtemps avec l'IA. Le but est de
+            produire une trace claire.
+          </p>
+        </div>
+
+        <div class="prompt-stack">
+          <article class="prompt-card">
+            <h3>Premier lancement</h3>
+            <pre>Lis WORKSPACE.md, puis lance ONBOARDING.md.</pre>
+          </article>
+          <article class="prompt-card">
+            <h3>Mode budget</h3>
+            <pre>Mode compact.
+Mon objectif : [...]
+Contexte utile : [...]
+Sortie attendue : [...]
+Ne lis aucun autre fichier sans raison.</pre>
+          </article>
+          <article class="prompt-card">
+            <h3>Anti-dependance</h3>
+            <pre>Agis comme un junior critique.
+Voici ma version brute : [...]
+Ne decide pas a ma place.
+Repere les trous et propose 3 ameliorations.</pre>
+          </article>
+          <article class="prompt-card">
+            <h3>Creer un tool, agent ou skill</h3>
+            <pre>Lis WORKSPACE.md, puis utilise 06_ai_workflows/BUILD_AI_TOOLS.md.
+Je veux rendre plus facile cette tache : [...].</pre>
+          </article>
+        </div>
+      </section>
+
+      <section class="section final-band">
+        <div>
+          <p class="eyebrow">A retenir</p>
+          <h2>Un bon usage de l'IA te rend plus clair, pas plus dependant.</h2>
+          <p>
+            Si le workspace produit plus de confusion, il echoue. S'il t'aide a
+            expliquer ce que tu fais, pourquoi tu le fais et ou sont tes preuves,
+            il fonctionne.
+          </p>
+        </div>
+        <a class="button primary" href="../WORKSPACE.md">Ouvrir la doctrine</a>
+      </section>
+    </main>
+  </body>
+</html>
